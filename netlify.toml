@@ -1,0 +1,41 @@
+# Mutts & Nutts — Netlify configuration
+#
+# This is a static site with no build step: plain HTML, CSS and vanilla JS.
+# "publish" is the folder Netlify serves. When you connect this repo with the
+# site living in website/, set the base directory to "website" in the Netlify
+# UI, or keep this file inside website/ as it is here.
+
+[build]
+  # No bundler, no framework, nothing to compile.
+  command = ""
+  publish = "."
+
+[build.environment]
+  # Nothing to install; skip dependency detection entirely.
+  NETLIFY_USE_YARN = "false"
+
+# Long-cache the fingerprint-free static assets. They are referenced by name,
+# so bump the filename if you replace a photo.
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+# HTML must revalidate so content edits go live immediately.
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+# The header/footer partials are fetched at runtime by js/main.js.
+[[headers]]
+  for = "/components/*"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "strict-origin-when-cross-origin"

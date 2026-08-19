@@ -1,0 +1,23 @@
+# gstack browser-tool scratch (logs, PIDs, auth tokens — never commit these)
+.gstack/
+**/.gstack/
+
+# Local agent/editor config
+.claude/
+
+# OS cruft
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+._*
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs and temp
+*.log
+*.tmp

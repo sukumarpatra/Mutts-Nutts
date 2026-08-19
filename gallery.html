@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery — Life at the Ranch | Mutts &amp; Nutts, Bengaluru</title>
+  <meta name="description" content="Zoomies, splashes, spa days and nap piles — a photographic tour of daily life at the Mutts & Nutts dog ranch in Whitefield, Bengaluru.">
+  <link rel="canonical" href="https://www.muttsandnutts.com/gallery.html">
+  <link rel="icon" type="image/webp" href="assets/images/logo.webp">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gallery — Life at the Ranch | Mutts &amp; Nutts">
+  <meta property="og:description" content="Zoomies, splashes, spa days and nap piles from the ranch.">
+  <meta property="og:image" content="https://www.muttsandnutts.com/assets/images/outdoor-pen.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body data-page="gallery">
+  <div class="page-loader" aria-hidden="true">
+    <div class="page-loader__mark">
+      <svg class="page-loader__paw" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 13.5c-2.7 0-5.5 2.1-5.5 4.6 0 1.4 1 2.4 2.5 2.4 1.1 0 1.9-.5 3-.5s1.9.5 3 .5c1.5 0 2.5-1 2.5-2.4 0-2.5-2.8-4.6-5.5-4.6zM7.2 8.1c.9-.3 1.4-1.5 1-2.8-.3-1.3-1.4-2.1-2.3-1.8-.9.3-1.4 1.5-1 2.8.3 1.3 1.4 2.1 2.3 1.8zm9.6 0c.9.3 2-.5 2.3-1.8.4-1.3-.1-2.5-1-2.8-.9-.3-2 .5-2.3 1.8-.4 1.3.1 2.5 1 2.8zM3.9 12.9c.8-.5.9-1.8.3-2.9-.6-1.1-1.8-1.6-2.6-1.1-.8.5-.9 1.8-.3 2.9.6 1.1 1.8 1.6 2.6 1.1zm16.2 0c.8.5 2 0 2.6-1.1.6-1.1.5-2.4-.3-2.9-.8-.5-2 0-2.6 1.1-.6 1.1-.5 2.4.3 2.9z"/></svg>
+      <span class="page-loader__text">Mutts &amp; Nutts</span>
+    </div>
+  </div>
+
+  <div data-include="components/header.html"></div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="page-hero__bg">
+        <img src="assets/images/bois.webp" alt="A joyful pack of ranch dogs" fetchpriority="high">
+      </div>
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span class="sep">·</span><span aria-current="page">Gallery</span>
+        </nav>
+        <h1>Evidence of excellent days</h1>
+        <p class="lead">Every photo below was somebody's daily update. Yours could be next.</p>
+      </div>
+      <div class="curve" aria-hidden="true">
+        <svg viewBox="0 0 1440 96" preserveAspectRatio="none"><path d="M0,96 L0,64 C240,8 480,0 720,24 C960,48 1200,88 1440,56 L1440,96 Z"/></svg>
+      </div>
+    </section>
+
+    <section class="section section--grand">
+      <div class="container">
+        <!-- Filters -->
+        <div class="gallery-filters" role="group" aria-label="Filter gallery by category" data-reveal>
+          <button class="filter-btn is-active" data-filter="all" aria-pressed="true">All Moments</button>
+          <button class="filter-btn" data-filter="play" aria-pressed="false">Meadow Play</button>
+          <button class="filter-btn" data-filter="swim" aria-pressed="false">Swimming</button>
+          <button class="filter-btn" data-filter="boarding" aria-pressed="false">Suite Life</button>
+          <button class="filter-btn" data-filter="grooming" aria-pressed="false">Spa Days</button>
+          <button class="filter-btn" data-filter="training" aria-pressed="false">Training</button>
+          <button class="filter-btn" data-filter="puppies" aria-pressed="false">Puppies</button>
+        </div>
+
+        <!-- Masonry -->
+        <div class="masonry" data-reveal="fade">
+          <figure class="masonry__item" data-category="play" tabindex="0" role="button" aria-label="View photo: Full-speed zoomies">
+            <img src="assets/images/outdoor-pen.webp" alt="Two dogs sprinting side by side across the meadow" loading="lazy">
+            <figcaption class="masonry__caption">Full-speed zoomies<span>The east meadow, 8 AM</span></figcaption>
+          </figure>
+          <figure class="masonry__item" data-category="swim" tabindex="0" role="button" aria-label="View photo: Cannonball season">
+            <img src="assets/images/swim-fit.webp" alt="Golden retriever swimming proudly with a ball" loading="lazy">
+            <figcaption class="masonry__caption">Cannonball season<span>The swimming cove</span></figcaption>
+          </figure>
+          <figure class="masonry__item" data-category="boarding" tabindex="0" role="button" aria-label="View photo: Post-lunch philosophy">
+            <img src="assets/images/hero-4.webp" alt="Dog napping deeply on soft bedding" loading="lazy">
+            <figcaption class="masonry__caption">Post-lunch philosophy<span>Garden suite 4</span></figcaption>
+          </figure>
+          <figure class="masonry__item" data-category="puppies" tabindex="0" role="button" aria-label="View photo: First week of school">
+            <img src="assets/images/puppy-school.webp" alt="Corgi puppy grinning mid-play" loading="lazy">
+            <figcaption class="masonry__caption">First week of school<span>Puppy corner</span></figcaption>
+          </figure>
+          <figure class="masonry__item" data-category="grooming" tabindex="0" role="button" aria-label="View photo: The after photo">
+            <img src="assets/images/full-grooming.webp" alt="Freshly groomed dog with a gleaming coat" loading="lazy">
+            <figcaption class="masonry__caption">The after photo<span>Spa &amp; grooming studio</span></figcaption>
+          </figure>
+          <figure class="masonry__item" data-category="training" tabindex="0" role="button" aria-label="View photo: Eyes on the prize">
+            <img src="assets/images/obedience.webp" alt="Dog holding a perfect sit-stay in the field" loading="lazy">
+            <figcaption class="masonry__caption">Eyes on the prize<span>Recall practice, west lawn</span></figcaption>
+          </figure>
+          <figure class="masonry__item" data-category="play" tabindex="0" role="button" aria-label="View photo: The welcoming committee">
+            <img src="assets/images/bois.webp" alt="A pack of dogs of every size, lined up and happy" loading="lazy">
+            <figcaption class="masonry__caption">The welcoming committee<span>Morning assembly</span></figcaption>
+          </figure>
+          <figure class="masonry__item" data-category="boarding" tabindex="0" role="button" aria-label="View photo: Room with a view">
+            <img src="assets/images/outdoor-pen.webp" alt="Content brown dog relaxing at the ranch" loading="lazy">
+            <figcaption class="masonry__caption">Room with a view<span>Lakeside suites</span></figcaption>
+          </figure>
+          <figure class="masonry__item" data-category="puppies" tabindex="0" role="button" aria-label="View photo: Nap negotiations">
+            <img src="assets/images/hero-3.webp" alt="Sleepy puppy resisting nap time" loading="lazy">
+            <figcaption class="masonry__caption">Nap negotiations<span>Puppy corner, 1 PM</span></figcaption>
+          </figure>
+          <figure class="masonry__item" data-category="play" tabindex="0" role="button" aria-label="View photo: Best friends, day two">
+            <img src="assets/images/bois.webp" alt="Two dogs who just became best friends" loading="lazy">
+            <figcaption class="masonry__caption">Best friends, day two<span>Matched playgroup</span></figcaption>
+          </figure>
+          <figure class="masonry__item" data-category="training" tabindex="0" role="button" aria-label="View photo: Graduation portrait">
+            <img src="assets/images/training-2.webp" alt="Young golden retriever after a training session" loading="lazy">
+            <figcaption class="masonry__caption">Graduation portrait<span>Puppy foundations, week 6</span></figcaption>
+          </figure>
+          <figure class="masonry__item" data-category="grooming" tabindex="0" role="button" aria-label="View photo: Mid-blowout dignity">
+            <img src="assets/images/jax-1.webp" alt="Beagle looking dignified after grooming" loading="lazy">
+            <figcaption class="masonry__caption">Mid-blowout dignity<span>Spa studio</span></figcaption>
+          </figure>
+          <figure class="masonry__item" data-category="boarding" tabindex="0" role="button" aria-label="View photo: Café regular">
+            <img src="assets/images/jax-1.webp" alt="Pug waiting patiently at the ranch café" loading="lazy">
+            <figcaption class="masonry__caption">Café regular<span>The Ranch Café</span></figcaption>
+          </figure>
+          <figure class="masonry__item" data-category="puppies" tabindex="0" role="button" aria-label="View photo: The look that gets treats">
+            <img src="assets/images/hero-3.webp" alt="Puppy with irresistibly soulful eyes" loading="lazy">
+            <figcaption class="masonry__caption">The look that gets treats<span>Works every time</span></figcaption>
+          </figure>
+          <figure class="masonry__item" data-category="play" tabindex="0" role="button" aria-label="View photo: Golden hour patrol">
+            <img src="assets/images/obedience.webp" alt="Golden retriever smiling during an evening walk" loading="lazy">
+            <figcaption class="masonry__caption">Golden hour patrol<span>Sunset lakeside walk</span></figcaption>
+          </figure>
+          <figure class="masonry__item" data-category="training" tabindex="0" role="button" aria-label="View photo: Paw, perfected">
+            <img src="assets/images/obedience.webp" alt="Dog offering a well-practised paw" loading="lazy">
+            <figcaption class="masonry__caption">Paw, perfected<span>Good manners class</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-band" data-reveal="zoom">
+          <div class="cta-band__bg">
+            <img src="assets/images/hero-3.webp" alt="" loading="lazy" aria-hidden="true">
+          </div>
+          <h2>Add your dog to this wall</h2>
+          <p>Every guest gets photographed like the celebrity they are. Professional shoot packages available for members.</p>
+          <div class="cta-band__actions">
+            <a class="btn btn--gold btn--lg" href="booking.html">Book a Stay</a>
+            <a class="btn btn--ghost-light btn--lg" href="https://www.instagram.com/" target="_blank" rel="noopener">Follow on Instagram</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button class="lightbox__btn lightbox__close" aria-label="Close photo viewer">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <button class="lightbox__btn lightbox__prev" aria-label="Previous photo">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+    </button>
+    <button class="lightbox__btn lightbox__next" aria-label="Next photo">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </button>
+    <figure class="lightbox__figure">
+      <img class="lightbox__img" src="" alt="">
+      <figcaption class="lightbox__caption"></figcaption>
+    </figure>
+    <span class="lightbox__count" aria-live="polite"></span>
+  </div>
+
+  <div data-include="components/footer.html"></div>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/animations.js"></script>
+  <script type="module" src="js/gallery.js"></script>
+</body>
+</html>
