@@ -3,27 +3,22 @@
    Chrome & shared behaviours: component includes, navigation, scroll UI.
    ========================================================================== */
 
+(() => {
 "use strict";
 
 /* --------------------------------------------------------------------------
    Component includes
-   Header/footer live in /components and are injected into every page,
-   so navigation is edited in exactly one place.
+   Header/footer markup lives in js/components.js and is swapped into the
+   [data-include] placeholders on every page, so navigation is edited in
+   exactly one place.
    -------------------------------------------------------------------------- */
-async function loadComponents() {
-  const slots = document.querySelectorAll("[data-include]");
-  await Promise.all(
-    [...slots].map(async (slot) => {
-      const url = slot.getAttribute("data-include");
-      try {
-        const res = await fetch(url);
-        if (!res.ok) throw new Error(`${url} → ${res.status}`);
-        slot.outerHTML = await res.text();
-      } catch (err) {
-        console.error("[include] failed:", err);
-      }
-    })
-  );
+function loadComponents() {
+  const parts = window.MN_COMPONENTS || {};
+  document.querySelectorAll("[data-include]").forEach((slot) => {
+    const key = slot.getAttribute("data-include");
+    if (parts[key]) slot.outerHTML = parts[key];
+    else console.error("[include] missing component:", key);
+  });
   document.dispatchEvent(new CustomEvent("components:loaded"));
 }
 
@@ -31,7 +26,7 @@ async function loadComponents() {
    Toast (shared, used by forms)
    -------------------------------------------------------------------------- */
 let toastTimer;
-export function showToast(message, type = "default") {
+function showToast(message, type = "default") {
   const toast = document.getElementById("toast");
   if (!toast) return;
   toast.textContent = message;
@@ -55,6 +50,46 @@ function initNavigation() {
   if (servicePages.includes(page)) {
     document.querySelectorAll('[data-nav="services"]').forEach((link) => {
       link.setAttribute("aria-current", "page");
+    });
+  }
+
+  // Services dropdown: CSS handles hover/focus; JS adds touch, Escape and aria-expanded
+  const dropItem = document.querySelector(".nav-item--dropdown");
+  const dropTrigger = dropItem?.querySelector(".nav-link--drop");
+  if (dropItem && dropTrigger) {
+    const noHover = window.matchMedia("(hover: none)");
+    const isShown = () =>
+      !dropItem.classList.contains("is-closed") &&
+      (dropItem.classList.contains("is-open") || dropItem.matches(":hover, :focus-within"));
+    const sync = () => dropTrigger.setAttribute("aria-expanded", String(isShown()));
+    const close = () => {
+      dropItem.classList.remove("is-open");
+      dropItem.classList.add("is-closed");
+      sync();
+    };
+
+    dropItem.addEventListener("mouseenter", () => { dropItem.classList.remove("is-closed"); sync(); });
+    dropItem.addEventListener("mouseleave", () => { dropItem.classList.remove("is-open", "is-closed"); sync(); });
+    dropItem.addEventListener("focusin", () => { dropItem.classList.remove("is-closed"); sync(); });
+    dropItem.addEventListener("focusout", () => requestAnimationFrame(sync));
+
+    // Touch screens have no hover: first tap opens the menu, second tap follows the link
+    dropTrigger.addEventListener("click", (e) => {
+      if (noHover.matches && !dropItem.classList.contains("is-open")) {
+        e.preventDefault();
+        dropItem.classList.remove("is-closed");
+        dropItem.classList.add("is-open");
+        sync();
+      }
+    });
+    document.addEventListener("click", (e) => {
+      if (!dropItem.contains(e.target) && dropItem.classList.contains("is-open")) close();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && isShown()) {
+        dropTrigger.focus();
+        close();
+      }
     });
   }
 
@@ -126,8 +161,10 @@ function initScrollUI() {
 function initSmoothAnchors() {
   document.addEventListener("click", (e) => {
     const link = e.target.closest('a[href^="#"]');
-    if (!link || link.getAttribute("href") === "#") return;
-    const target = document.querySelector(link.getAttribute("href"));
+    const href = link?.getAttribute("href");
+    // "#/page" links belong to the single-file build's router, not in-page anchors
+    if (!link || href === "#" || href.startsWith("#/")) return;
+    const target = document.querySelector(href);
     if (!target) return;
     e.preventDefault();
     const headerH = document.getElementById("siteHeader")?.offsetHeight ?? 0;
@@ -210,9 +247,9 @@ function initLoader() {
 /* --------------------------------------------------------------------------
    Boot
    -------------------------------------------------------------------------- */
-document.addEventListener("DOMContentLoaded", async () => {
+document.addEventListener("DOMContentLoaded", () => {
   initLoader();
-  await loadComponents();
+  loadComponents();
 
   initNavigation();
   initScrollUI();
@@ -224,3 +261,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   const year = document.getElementById("footerYear");
   if (year) year.textContent = new Date().getFullYear();
 });
+
+// Shared with the other page scripts (no ES modules, so the site also works from file://)
+window.MN = Object.assign(window.MN || {}, { showToast });
+})();

@@ -27,12 +27,6 @@
   [headers.values]
     Cache-Control = "public, max-age=0, must-revalidate"
 
-# The header/footer partials are fetched at runtime by js/main.js.
-[[headers]]
-  for = "/components/*"
-  [headers.values]
-    Cache-Control = "public, max-age=0, must-revalidate"
-
 [[headers]]
   for = "/*"
   [headers.values]

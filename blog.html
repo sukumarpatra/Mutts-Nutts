@@ -6,7 +6,11 @@
   <title>The Ranch Journal — Dog Care Notes from Mutts &amp; Nutts</title>
   <meta name="description" content="Notes from the ranch: honest, practical writing on dog boarding, training, monsoon care and life with Bengaluru's dogs.">
   <link rel="canonical" href="https://www.muttsandnutts.com/blog.html">
-  <link rel="icon" type="image/webp" href="assets/images/logo.webp">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#22392b">
   <meta property="og:type" content="website">
   <meta property="og:title" content="The Ranch Journal — Mutts &amp; Nutts">
   <meta property="og:description" content="Honest, practical writing on dog care from the ranch team.">
@@ -15,10 +19,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/variables.css">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/animations.css">
-  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/variables.css?v=20260923">
+  <link rel="stylesheet" href="css/style.css?v=20260923">
+  <link rel="stylesheet" href="css/animations.css?v=20260923">
+  <link rel="stylesheet" href="css/responsive.css?v=20260923">
 </head>
 
 <body data-page="blog">
@@ -29,7 +33,7 @@
     </div>
   </div>
 
-  <div data-include="components/header.html"></div>
+  <div data-include="header"></div>
 
   <main id="main">
     <section class="page-hero">
@@ -200,8 +204,9 @@
     </section>
   </main>
 
-  <div data-include="components/footer.html"></div>
-  <script type="module" src="js/main.js"></script>
-  <script type="module" src="js/animations.js"></script>
+  <div data-include="footer"></div>
+  <script defer src="js/components.js?v=20260923"></script>
+  <script defer src="js/main.js?v=20260923"></script>
+  <script defer src="js/animations.js?v=20260923"></script>
 </body>
 </html>

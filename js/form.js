@@ -4,14 +4,15 @@
    Exported helpers are reused by booking.js.
    ========================================================================== */
 
+(() => {
 "use strict";
+const { showToast } = window.MN;
 
-import { showToast } from "./main.js";
 
 /* --------------------------------------------------------------------------
    Validators
    -------------------------------------------------------------------------- */
-export const validators = {
+const validators = {
   required: (value) => String(value).trim().length > 0,
   email: (value) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(String(value).trim()),
   phone: (value) => /^[+]?[\d\s()-]{8,16}$/.test(String(value).trim()),
@@ -23,7 +24,7 @@ export const validators = {
    A field opts in via data-validate="required email" and shows its own
    .error-msg. Returns true when valid.
    -------------------------------------------------------------------------- */
-export function validateField(input) {
+function validateField(input) {
   const field = input.closest(".field");
   if (!field) return true;
   const rules = (input.dataset.validate || "").split(/\s+/).filter(Boolean);
@@ -51,7 +52,7 @@ function capitalize(s) {
 }
 
 /* Validate every opted-in control inside a container. */
-export function validateGroup(container) {
+function validateGroup(container) {
   const controls = container.querySelectorAll("[data-validate]");
   let firstInvalid = null;
   controls.forEach((input) => {
@@ -66,7 +67,7 @@ export function validateGroup(container) {
 }
 
 /* Live re-validation: clear errors as the user fixes them. */
-export function attachLiveValidation(scope) {
+function attachLiveValidation(scope) {
   scope.querySelectorAll("[data-validate]").forEach((input) => {
     const evt = input.tagName === "SELECT" ? "change" : "blur";
     input.addEventListener(evt, () => validateField(input));
@@ -79,7 +80,7 @@ export function attachLiveValidation(scope) {
 /* --------------------------------------------------------------------------
    File dropzones — click, drag & drop, name display, size guard
    -------------------------------------------------------------------------- */
-export function initDropzones(scope = document) {
+function initDropzones(scope = document) {
   scope.querySelectorAll(".dropzone").forEach((zone) => {
     const input = zone.querySelector('input[type="file"]');
     const nameEl = zone.querySelector(".file-name");
@@ -130,7 +131,7 @@ export function initDropzones(scope = document) {
 }
 
 /* Read a File into a base64 payload for the Apps Script endpoint. */
-export function fileToBase64(file) {
+function fileToBase64(file) {
   return new Promise((resolve, reject) => {
     const reader = new FileReader();
     reader.onload = () =>
@@ -189,3 +190,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initDropzones();
   initContactForm();
 });
+
+// Shared with the other page scripts (no ES modules, so the site also works from file://)
+window.MN = Object.assign(window.MN || {}, { validators, validateField, validateGroup, attachLiveValidation, initDropzones, fileToBase64 });
+})();

@@ -6,7 +6,11 @@
   <title>About the Ranch — Mutts &amp; Nutts | Luxury Dog Resort, Bengaluru</title>
   <meta name="description" content="The story of Mutts & Nutts — a two-acre lakeside dog ranch in Whitefield, Bengaluru, built by dog people, for dog people.">
   <link rel="canonical" href="https://www.muttsandnutts.com/about.html">
-  <link rel="icon" type="image/webp" href="assets/images/logo.webp">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#22392b">
   <meta property="og:type" content="website">
   <meta property="og:title" content="About the Ranch — Mutts &amp; Nutts">
   <meta property="og:description" content="A two-acre lakeside dog ranch in Whitefield, built by dog people, for dog people.">
@@ -15,10 +19,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/variables.css">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/animations.css">
-  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/variables.css?v=20260923">
+  <link rel="stylesheet" href="css/style.css?v=20260923">
+  <link rel="stylesheet" href="css/animations.css?v=20260923">
+  <link rel="stylesheet" href="css/responsive.css?v=20260923">
 </head>
 
 <body data-page="about">
@@ -29,7 +33,7 @@
     </div>
   </div>
 
-  <div data-include="components/header.html"></div>
+  <div data-include="header"></div>
 
   <main id="main">
     <!-- Page hero -->
@@ -41,10 +45,10 @@
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="index.html">Home</a><span class="sep">·</span><span aria-current="page">About</span>
         </nav>
-        <h1>Built by dog people, for dog people</h1>
-        <p class="lead">We couldn't find a place good enough to leave our own dogs. So we spent two years building one.</p>
+        <h1>Less Stress for You. Pure Vacation for Them.</h1>
+        <p class="lead">We couldn't find a place good enough to leave our own dogs. So we spent last few years building and curating one.</p>
         <div class="page-hero__meta">
-          <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Camp Lake, Kannamangala</span>
+          <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Mutts & Nutts Camp, Near Kannamangala lake.</span>
           <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 15 8l6 .9-4.4 4.3 1 6.1L12 16.4 6.4 19.3l1-6.1L3 8.9 9 8z"/></svg>Est. 2020</span>
           <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>Open 365 days</span>
         </div>
@@ -60,8 +64,8 @@
         <div data-reveal="left">
           <span class="eyebrow">Our Story</span>
           <h2 class="heading-1">It started with a holiday<br>we almost cancelled</h2>
-          <p class="lead" style="margin-bottom:1.25rem;">In 2019, our founders toured every boarding facility within an hour of Bengaluru looking for somewhere to leave their two rescues, Mutts and Nutts. What they found were rows of cages, harried staff, and brochures that promised more than the kennels delivered.</p>
-          <p style="color:var(--ink-soft); margin-bottom:1.25rem;">So they did the unreasonable thing: bought two acres of farmland beside Camp Lake in Kannamangala, and spent two years turning it into the place they'd been searching for. Open-sided suites that catch the lake breeze. Meadows fenced for safe off-leash sprints. A shallow swimming cove. A café where owners linger long after drop-off.</p>
+          <p class="lead" style="margin-bottom:1.25rem;">In 2019, our founders toured every boarding facility within an hour of  Whitefield, Bengaluru looking for somewhere to leave their two rescues, Mutts and Nutts. What they found were rows of cages, harried staff, and brochures that promised more than the kennels delivered.</p>
+          <p style="color:var(--ink-soft); margin-bottom:1.25rem;">So they did the unreasonable thing: leased two acres of farmland beside Camp Lake in Kannamangala, and spent two years turning it into the place they'd been searching for. Open-sided suites that catch the lake breeze. Meadows fenced for safe off-leash sprints.  A pet friendly café where everyone can relax and enjoy the nature with good delicious food.</p>
           <p style="color:var(--ink-soft);">Six years and twelve thousand stays later, the brief hasn't changed: <strong>every dog leaves better than they arrived</strong> — better rested, better exercised, better socialised, and utterly convinced they've been on holiday too.</p>
         </div>
         <div class="split__media" data-reveal="right">
@@ -151,8 +155,9 @@
     </section>
   </main>
 
-  <div data-include="components/footer.html"></div>
-  <script type="module" src="js/main.js"></script>
-  <script type="module" src="js/animations.js"></script>
+  <div data-include="footer"></div>
+  <script defer src="js/components.js?v=20260923"></script>
+  <script defer src="js/main.js?v=20260923"></script>
+  <script defer src="js/animations.js?v=20260923"></script>
 </body>
 </html>

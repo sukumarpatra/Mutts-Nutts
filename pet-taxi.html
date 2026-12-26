@@ -4,9 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Pet Taxi in Bengaluru — Door-to-Ranch Transport | Mutts &amp; Nutts</title>
-  <meta name="description" content="Air-conditioned, crash-tested pet transport between your door and the ranch — with arrival photos and live updates. From ₹500 per trip across Bengaluru.">
+  <meta name="description" content="Air-conditioned, crash-tested pet transport between your door and the ranch — with arrival photos and live updates across Bengaluru.">
   <link rel="canonical" href="https://www.muttsandnutts.com/pet-taxi.html">
-  <link rel="icon" type="image/webp" href="assets/images/logo.webp">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#22392b">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Pet Taxi — Mutts &amp; Nutts">
   <meta property="og:description" content="Air-conditioned, secured pet transport across Bengaluru with arrival updates.">
@@ -15,10 +19,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/variables.css">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/animations.css">
-  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/variables.css?v=20260923">
+  <link rel="stylesheet" href="css/style.css?v=20260923">
+  <link rel="stylesheet" href="css/animations.css?v=20260923">
+  <link rel="stylesheet" href="css/responsive.css?v=20260923">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -26,8 +30,7 @@
     "name": "Pet Taxi",
     "provider": { "@type": "LocalBusiness", "name": "Mutts & Nutts Dog Ranch", "telephone": "+91-63661-27771" },
     "areaServed": "Bengaluru",
-    "description": "Air-conditioned, secured door-to-door pet transport across Bengaluru.",
-    "offers": { "@type": "Offer", "price": "500", "priceCurrency": "INR" }
+    "description": "Air-conditioned, secured door-to-door pet transport across Bengaluru."
   }
   </script>
 </head>
@@ -40,7 +43,7 @@
     </div>
   </div>
 
-  <div data-include="components/header.html"></div>
+  <div data-include="header"></div>
 
   <main id="main">
     <section class="page-hero">
@@ -54,13 +57,12 @@
         <h1>The commute is part of the care</h1>
         <p class="lead">Air-conditioned vans, crash-tested crates and harness anchors, drivers trained in dog handling — and a photo when they arrive, every time.</p>
         <div class="page-hero__meta">
-          <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>From ₹500 / trip</span>
           <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>All of Bengaluru</span>
           <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>Arrival photo, always</span>
         </div>
         <div class="hero__ctas" style="margin-top:2rem;">
           <a class="btn btn--gold btn--lg" href="booking.html?service=Pet%20Taxi">Book a Ride</a>
-          <a class="btn btn--ghost-light btn--lg" href="#zones">Zones &amp; Fares</a>
+          <a class="btn btn--ghost-light btn--lg" href="#zones">See Coverage</a>
         </div>
       </div>
       <div class="curve" aria-hidden="true">
@@ -84,7 +86,7 @@
           <div class="feature-tile">
             <span class="icon-round icon-round--gold"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><circle cx="12" cy="12" r="10"/></svg></span>
             <h3>Climate &amp; calm</h3>
-            <p>Air-conditioned cabins, non-slip flooring, and quiet music. Anxious travellers get a familiar handler riding along at no charge.</p>
+            <p>Air-conditioned cabins, non-slip flooring, and quiet music. Anxious travellers can have a familiar handler riding along.</p>
           </div>
           <div class="feature-tile">
             <span class="icon-round icon-round--brown"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></span>
@@ -99,40 +101,36 @@
     <section class="section section--cream-deep" id="zones">
       <div class="container" style="max-width:56rem;">
         <div class="section-head section-head--center" data-reveal>
-          <span class="eyebrow eyebrow--center">Zones &amp; Fares</span>
-          <h2 class="heading-1">Simple flat fares by zone</h2>
-          <p class="lead" style="margin-inline:auto;">One-way fares to or from the ranch. Round trips booked together get 15% off the return leg.</p>
+          <span class="eyebrow eyebrow--center">Coverage Zones</span>
+          <h2 class="heading-1">Door-to-door across Bengaluru</h2>
+          <p class="lead" style="margin-inline:auto;">Book one-way or round trips between your door and the ranch.</p>
         </div>
         <div class="table-scroll" data-reveal>
           <table class="rate-table">
             <thead>
-              <tr><th scope="col">Zone</th><th scope="col">Areas (examples)</th><th scope="col">One-way</th></tr>
+              <tr><th scope="col">Zone</th><th scope="col">Areas (examples)</th></tr>
             </thead>
             <tbody>
               <tr>
                 <td><strong>Zone 1 · 0–10 km</strong></td>
                 <td>Whitefield, Kadugodi, Hoskote Road, Budigere</td>
-                <td class="amount">₹500</td>
               </tr>
               <tr>
                 <td><strong>Zone 2 · 10–20 km</strong></td>
                 <td>Marathahalli, KR Puram, Hebbal, Sarjapur Road</td>
-                <td class="amount">₹800</td>
               </tr>
               <tr>
                 <td><strong>Zone 3 · 20–35 km</strong></td>
                 <td>Indiranagar, Koramangala, HSR, Jayanagar, Yelahanka</td>
-                <td class="amount">₹1,200</td>
               </tr>
               <tr>
                 <td><strong>Airport runs</strong></td>
                 <td>KIA pick-ups &amp; drops, timed to your flight</td>
-                <td class="amount">₹1,800</td>
               </tr>
             </tbody>
           </table>
         </div>
-        <p class="center mt-4" style="font-size:var(--text-sm); color:var(--ink-faint);" data-reveal>Two dogs from the same home travel together for +₹200. Vet-visit runs (wait included) quoted on request.</p>
+        <p class="center mt-4" style="font-size:var(--text-sm); color:var(--ink-faint);" data-reveal>Dogs from the same home can travel together. Vet-visit runs with wait time are available on request.</p>
       </div>
     </section>
 
@@ -182,8 +180,9 @@
     </section>
   </main>
 
-  <div data-include="components/footer.html"></div>
-  <script type="module" src="js/main.js"></script>
-  <script type="module" src="js/animations.js"></script>
+  <div data-include="footer"></div>
+  <script defer src="js/components.js?v=20260923"></script>
+  <script defer src="js/main.js?v=20260923"></script>
+  <script defer src="js/animations.js?v=20260923"></script>
 </body>
 </html>

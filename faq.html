@@ -6,7 +6,11 @@
   <title>FAQ &amp; Policies — Mutts &amp; Nutts | Bengaluru Dog Resort</title>
   <meta name="description" content="Vaccination requirements, check-in times, cancellation policy and every other question dog parents ask before their first stay at the ranch.">
   <link rel="canonical" href="https://www.muttsandnutts.com/faq.html">
-  <link rel="icon" type="image/webp" href="assets/images/logo.webp">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#22392b">
   <meta property="og:type" content="website">
   <meta property="og:title" content="FAQ &amp; Policies — Mutts &amp; Nutts">
   <meta property="og:description" content="Everything dog parents ask before their first ranch stay — answered honestly.">
@@ -15,10 +19,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/variables.css">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/animations.css">
-  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/variables.css?v=20260923">
+  <link rel="stylesheet" href="css/style.css?v=20260923">
+  <link rel="stylesheet" href="css/animations.css?v=20260923">
+  <link rel="stylesheet" href="css/responsive.css?v=20260923">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -62,7 +66,7 @@
     </div>
   </div>
 
-  <div data-include="components/header.html"></div>
+  <div data-include="header"></div>
 
   <main id="main">
     <section class="page-hero">
@@ -173,10 +177,10 @@
             <div class="faq-item__a"><div><p>Full refund up to 72 hours before check-in; 50% within 72 hours; no-shows are non-refundable. Festival-season bookings (Diwali, Christmas–New Year, long weekends) are transferable to new dates within six months instead of refundable.</p></div></div>
           </div>
           <div class="faq-item">
-            <button class="faq-item__q" aria-expanded="false">Do you offer discounts for multiple dogs or long stays?
+            <button class="faq-item__q" aria-expanded="false">Do you have options for multiple dogs or long stays?
               <span class="faq-item__icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
             </button>
-            <div class="faq-item__a"><div><p>Yes on both counts. A second dog from the same family sharing a suite stays at 20% off. Stays of 7+ nights drop to ₹850/night and 30+ nights to ₹800/night — and Ranch Club members save a further 10–15% on everything.</p></div></div>
+            <div class="faq-item__a"><div><p>Yes on both counts. Dogs from the same family can share a larger suite, and we offer dedicated care options for extended stays. Ask our team about current multi-dog, long-stay and Ranch Club benefits.</p></div></div>
           </div>
           <div class="faq-item">
             <button class="faq-item__q" aria-expanded="false">Where exactly are you, and is parking available?
@@ -206,8 +210,9 @@
     </section>
   </main>
 
-  <div data-include="components/footer.html"></div>
-  <script type="module" src="js/main.js"></script>
-  <script type="module" src="js/animations.js"></script>
+  <div data-include="footer"></div>
+  <script defer src="js/components.js?v=20260923"></script>
+  <script defer src="js/main.js?v=20260923"></script>
+  <script defer src="js/animations.js?v=20260923"></script>
 </body>
 </html>

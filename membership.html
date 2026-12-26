@@ -6,7 +6,11 @@
   <title>Ranch Club Membership — Mutts &amp; Nutts | Bengaluru</title>
   <meta name="description" content="Join the Ranch Club: monthly daycare bundles, priority festival booking, spa perks and member rates on boarding — from ₹6,999 a month.">
   <link rel="canonical" href="https://www.muttsandnutts.com/membership.html">
-  <link rel="icon" type="image/webp" href="assets/images/logo.webp">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#22392b">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Ranch Club Membership — Mutts &amp; Nutts">
   <meta property="og:description" content="Monthly daycare bundles, priority booking and member rates — from ₹6,999.">
@@ -15,10 +19,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/variables.css">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/animations.css">
-  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/variables.css?v=20260923">
+  <link rel="stylesheet" href="css/style.css?v=20260923">
+  <link rel="stylesheet" href="css/animations.css?v=20260923">
+  <link rel="stylesheet" href="css/responsive.css?v=20260923">
 </head>
 
 <body data-page="membership">
@@ -29,7 +33,7 @@
     </div>
   </div>
 
-  <div data-include="components/header.html"></div>
+  <div data-include="header"></div>
 
   <main id="main">
     <section class="page-hero">
@@ -65,8 +69,8 @@
           <div class="price-card">
             <div class="price-card__kicker">The Weekender</div>
             <h3>Scout</h3>
-            <div class="price-card__amount">₹3,999 <span class="per">/ month</span></div>
-            <p class="price-card__note">6 daycare days · ₹667 per visit</p>
+            <div class="price-card__amount"><span class="price-blur" aria-hidden="true">₹3,999</span><span class="visually-hidden">Price on request</span> <span class="per">/ month</span></div>
+            <p class="price-card__note">6 daycare days · <span class="price-blur" aria-hidden="true">₹667</span><span class="visually-hidden">price on request</span> per visit</p>
             <ul class="price-card__list">
               <li><span class="check">✓</span>6 full daycare days a month</li>
               <li><span class="check">✓</span>Priority weekend booking</li>
@@ -80,8 +84,8 @@
             <span class="price-card__flag">Most Popular</span>
             <div class="price-card__kicker">The Regular</div>
             <h3>Ranger</h3>
-            <div class="price-card__amount">₹6,999 <span class="per">/ month</span></div>
-            <p class="price-card__note">12 daycare days · ₹583 per visit</p>
+            <div class="price-card__amount"><span class="price-blur" aria-hidden="true">₹6,999</span><span class="visually-hidden">Price on request</span> <span class="per">/ month</span></div>
+            <p class="price-card__note">12 daycare days · <span class="price-blur" aria-hidden="true">₹583</span><span class="visually-hidden">Price on request</span> per visit</p>
             <ul class="price-card__list">
               <li><span class="check">✓</span>12 full daycare days a month</li>
               <li><span class="check">✓</span>Priority booking incl. festival season</li>
@@ -95,7 +99,7 @@
           <div class="price-card">
             <div class="price-card__kicker">The Local Legend</div>
             <h3>Alpha</h3>
-            <div class="price-card__amount">₹11,999 <span class="per">/ month</span></div>
+            <div class="price-card__amount"><span class="price-blur" aria-hidden="true">₹11,999</span><span class="visually-hidden">Price on request</span> <span class="per">/ month</span></div>
             <p class="price-card__note">Unlimited daycare · best for daily regulars</p>
             <ul class="price-card__list">
               <li><span class="check">✓</span>Unlimited daycare, all month</li>
@@ -185,8 +189,9 @@
     </section>
   </main>
 
-  <div data-include="components/footer.html"></div>
-  <script type="module" src="js/main.js"></script>
-  <script type="module" src="js/animations.js"></script>
+  <div data-include="footer"></div>
+  <script defer src="js/components.js?v=20260923"></script>
+  <script defer src="js/main.js?v=20260923"></script>
+  <script defer src="js/animations.js?v=20260923"></script>
 </body>
 </html>

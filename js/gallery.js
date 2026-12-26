@@ -3,6 +3,7 @@
    Masonry filtering + lightbox with keyboard navigation.
    ========================================================================== */
 
+(() => {
 "use strict";
 
 /* --------------------------------------------------------------------------
@@ -119,3 +120,4 @@ document.addEventListener("DOMContentLoaded", () => {
   initGalleryFilters();
   initLightbox();
 });
+})();

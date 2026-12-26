@@ -28,22 +28,23 @@ website/
 │   ├── animations.css      Keyframes + scroll-reveal system
 │   └── responsive.css      Breakpoints 360px → ultra-wide + print
 ├── js/
+│   ├── components.js       Shared header + footer markup (edit nav here)
 │   ├── main.js             Includes, nav, scroll UI, FAQ, ripple, loader
 │   ├── animations.js       IntersectionObserver reveals, counters, tilt
 │   ├── gallery.js          Filters + lightbox (keyboard + swipe)
 │   ├── form.js             Validation helpers, dropzones, contact form
 │   └── booking.js          Wizard + Google Sheets submission
-├── components/
-│   ├── header.html         Injected into every page via data-include
-│   └── footer.html
-├── assets/images/logo.webp
+├── assets/images/logo-wide.webp   Logo (header + footer)
+├── assets/icons/            Favicons + app icons
+├── favicon.ico / site.webmanifest
 └── google-apps-script/Code.gs   Google Sheets backend
 ```
 
 ## Run locally
 
-The header/footer are loaded with `fetch()`, so the site needs any static server
-(opening files directly with `file://` won't load the shared components):
+You can double-click any `.html` file to preview it — the shared header/footer
+and all scripts work from `file://`. A static server matches production more
+closely (and is needed to test the booking submission):
 
 ```bash
 cd website
@@ -93,15 +94,30 @@ Any static host works — upload the `website/` folder contents:
 After deploying, update the domain in `sitemap.xml`, `robots.txt` and the
 `canonical`/OG tags if it differs from `www.muttsandnutts.com`.
 
+## Single-file version
+
+`tools/build_single_file.py` packs the whole site — all pages, CSS, JS and
+images — into one self-contained `../single-file/index.html` (about 5 MB).
+Pages become `#/about`, `#/booking?service=Daycare` and so on. Keep editing the
+multi-page files here, then rebuild:
+
+```bash
+cd website
+python tools/build_single_file.py
+```
+
 ## Customisation notes
 
 - **Design tokens** live in `css/variables.css` — change the palette, type scale
   or radii once and the whole site follows.
-- **Navigation** is edited once in `components/header.html` / `footer.html`.
+- **Navigation, footer links and contact details** are edited once in
+  `js/components.js`.
+- **After editing CSS/JS**, bump the `?v=` number on the `<link>`/`<script>`
+  tags (search for `?v=`) so visitors' browsers fetch the new files.
 - **Images** are premium Unsplash placeholders (hotlinked). For production,
   replace them with the ranch's own photography in `assets/images/` and swap the
   URLs. Keep the same aspect ratios to avoid layout shift.
 - **Booking pre-selection**: link to `booking.html?service=Daycare` (any service
   name) to pre-select that service in the wizard.
-- Phone, email and address appear in `components/`, page schema blocks and the
+- Phone, email and address appear in `js/components.js`, page schema blocks and the
   contact page — search for `63661` to find every instance.

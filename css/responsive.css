@@ -23,9 +23,12 @@
   .nav-toggle { display: grid; }
   .topbar__meta span:nth-child(2) { display: none; }
 
+  .hero { flex-direction: column; align-items: stretch; justify-content: center; }
   .hero__inner { grid-template-columns: 1fr; }
   .hero__card { justify-self: start; width: min(26rem, 100%); }
-  .hero__review { position: static; margin-top: 2rem; width: max-content; }
+  /* Review badge drops into the flow below the hero content, aligned to the container edge */
+  .hero__review { position: static; align-self: flex-start; margin: 2rem 0 0 var(--gutter); width: max-content; }
+  .hero__scroll { display: none; }
 
   .split { grid-template-columns: 1fr; }
   .split--reverse > .split__media { order: 0; }
@@ -79,7 +82,7 @@
   .topbar__meta { display: none; }
   .topbar__inner { justify-content: center; }
 
-  .brand img { width: 4.5rem; height: 4.5rem; }
+  .brand__logo { height: 3.2rem; }
 
   .hero { padding-top: 7.5rem; }
   .hero__stats { gap: 1.25rem 2rem; }

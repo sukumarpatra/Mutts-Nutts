@@ -7,7 +7,11 @@
   <meta name="description" content="An eight-acre lakeside dog ranch in Whitefield, Bengaluru. Luxury overnight boarding, daycare, grooming, training, swimming and pet taxi — where every dog is family.">
   <meta name="keywords" content="dog boarding bengaluru, luxury pet resort, dog daycare whitefield, dog training bangalore, pet hotel">
   <link rel="canonical" href="https://www.muttsandnutts.com/">
-  <link rel="icon" type="image/webp" href="assets/images/logo.webp">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#22392b">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
@@ -28,10 +32,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="css/variables.css">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/animations.css">
-  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/variables.css?v=20260923">
+  <link rel="stylesheet" href="css/style.css?v=20260923">
+  <link rel="stylesheet" href="css/animations.css?v=20260923">
+  <link rel="stylesheet" href="css/responsive.css?v=20260923">
 
   <!-- Schema.org — Local Business -->
   <script type="application/ld+json">
@@ -45,10 +49,9 @@
     "telephone": "+91-63661-27771",
     "email": "info@muttsandnutts.in",
     "image": "assets/images/outdoor-pen.webp",
-    "priceRange": "₹₹₹",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Camp Lake Ranch, Kannamangala",
+      "streetAddress": "M&N Camp, Kannamangala lake",
       "addressLocality": "Whitefield, Bengaluru",
       "addressRegion": "Karnataka",
       "postalCode": "560067",
@@ -76,7 +79,7 @@
     </div>
   </div>
 
-  <div data-include="components/header.html"></div>
+  <div data-include="header"></div>
 
   <main id="main">
 
@@ -195,7 +198,7 @@
         <div data-reveal="right">
           <span class="eyebrow">A Ranch, Not a Kennel</span>
           <h2 class="heading-1">Built for dogs.<br>Run by people who <em class="brand-accent">adore them.</em></h2>
-          <p class="lead" style="margin-bottom: 1.25rem;">Mutts &amp; Nutts began with a simple frustration: nowhere in Bengaluru felt good enough to leave our own dogs. So we built the place ourselves — a working ranch beside Camp Lake, where dogs live the way dogs were meant to.</p>
+          <p class="lead" style="margin-bottom: 1.25rem;">Mutts &amp; Nutts began with a simple frustration: nowhere in Bengaluru felt good enough to leave our own dogs. So we built the place ourselves — a working ranch beside Kannamangala Lake, where dogs live the way dogs were meant to.</p>
           <ul class="checklist">
             <li><span class="check"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span><strong>Open-air living</strong> — sunlit suites with cross-ventilation, never cages.</span></li>
             <li><span class="check"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span><strong>Small, known packs</strong> — every dog is temperament-matched before play.</span></li>
@@ -206,189 +209,6 @@
             Our Story
             <svg class="btn__arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= SERVICES ================= -->
-    <section class="section section--cream-deep" id="services">
-      <div class="container">
-        <div class="section-head section-head--split" data-reveal>
-          <div>
-            <span class="eyebrow">What We Do</span>
-            <h2 class="heading-1">Everything your dog needs.<br>Under one very big sky.</h2>
-          </div>
-          <a class="btn btn--ghost" href="booking.html">Book Any Service</a>
-        </div>
-
-        <div class="services-grid" data-reveal-stagger>
-          <!-- Boarding -->
-          <article class="service-card">
-            <div class="service-card__media">
-              <img src="assets/images/hero-4.webp" alt="Dog sleeping peacefully on soft bedding" loading="lazy">
-              <span class="service-card__icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9v11h14V9"/><path d="M9 20v-6h6v6"/></svg>
-              </span>
-            </div>
-            <div class="service-card__body">
-              <h3>Overnight Boarding</h3>
-              <p>Private, breezy suites, handpicked bedding, and evenings that end with a meadow walk and a goodnight cuddle.</p>
-              <div class="service-card__tags"><span>Private suites</span><span>Daily updates</span><span>Custom meals</span></div>
-              <div class="service-card__foot">
-                <span class="service-card__price">From<strong>₹900 / night</strong></span>
-                <a class="link-more" href="boarding.html">Learn more
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Daycare -->
-          <article class="service-card">
-            <div class="service-card__media">
-              <img src="assets/images/hero-3.webp" alt="Dogs playing together outdoors at the ranch" loading="lazy">
-              <span class="service-card__icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
-              </span>
-            </div>
-            <div class="service-card__body">
-              <h3>Daycare &amp; Play</h3>
-              <p>Full days of supervised play in temperament-matched packs — home by dinner, gloriously tired.</p>
-              <div class="service-card__tags"><span>Pack play</span><span>Nap rooms</span><span>Half &amp; full day</span></div>
-              <div class="service-card__foot">
-                <span class="service-card__price">From<strong>₹400 / half-day</strong></span>
-                <a class="link-more" href="daycare.html">Learn more
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Grooming -->
-          <article class="service-card">
-            <div class="service-card__media">
-              <img src="assets/images/full-grooming.webp" alt="Freshly groomed dog with soft, brushed coat" loading="lazy">
-              <span class="service-card__icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 8.5 20 20M8.5 15.5 20 4"/></svg>
-              </span>
-            </div>
-            <div class="service-card__body">
-              <h3>Spa &amp; Grooming</h3>
-              <p>Unhurried, fear-free grooming — warm baths, gentle hands, and coats that come home gleaming.</p>
-              <div class="service-card__tags"><span>Fear-free</span><span>Breed styling</span><span>De-shedding</span></div>
-              <div class="service-card__foot">
-                <span class="service-card__price">From<strong>₹800 / session</strong></span>
-                <a class="link-more" href="grooming.html">Learn more
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Training -->
-          <article class="service-card">
-            <div class="service-card__media">
-              <img src="assets/images/puppy-school.webp" alt="Puppy attentive during an early training session" loading="lazy">
-              <span class="service-card__icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 15 8l6 .9-4.4 4.3 1 6.1L12 16.4 6.4 19.3l1-6.1L3 8.9 9 8z"/></svg>
-              </span>
-            </div>
-            <div class="service-card__body">
-              <h3>Dog &amp; Puppy Training</h3>
-              <p>Reward-based training that builds confidence, not fear — from first sits to serious manners.</p>
-              <div class="service-card__tags"><span>Positive only</span><span>Puppy school</span><span>Behaviour help</span></div>
-              <div class="service-card__foot">
-                <span class="service-card__price">From<strong>₹1,200 / session</strong></span>
-                <a class="link-more" href="training.html">Learn more
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Board & Train -->
-          <article class="service-card">
-            <div class="service-card__media">
-              <img src="assets/images/swim-fit.webp" alt="Ranch dog in top form during board and train" loading="lazy">
-              <span class="service-card__icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>
-              </span>
-            </div>
-            <div class="service-card__body">
-              <h3>Board &amp; Train</h3>
-              <p>Two to four immersive weeks at the ranch — daily lessons, weekly video reports, and a handover session for you.</p>
-              <div class="service-card__tags"><span>2–4 weeks</span><span>Weekly reports</span><span>Owner handover</span></div>
-              <div class="service-card__foot">
-                <span class="service-card__price">From<strong>₹22,000 / 2 wks</strong></span>
-                <a class="link-more" href="board-train.html">Learn more
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Pet Taxi -->
-          <article class="service-card">
-            <div class="service-card__media">
-              <img src="assets/images/jax-1.webp" alt="Owner with her dog ready for a comfortable ride" loading="lazy">
-              <span class="service-card__icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14l-1.5-6h-11z"/><circle cx="7.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/><path d="M6.5 11 8 6h8l1.5 5"/></svg>
-              </span>
-            </div>
-            <div class="service-card__body">
-              <h3>Pet Taxi</h3>
-              <p>Air-conditioned, crash-tested comfort between your door and ours — with a familiar face at the wheel.</p>
-              <div class="service-card__tags"><span>Door to door</span><span>AC fleet</span><span>Live tracking</span></div>
-              <div class="service-card__foot">
-                <span class="service-card__price">From<strong>₹500 / trip</strong></span>
-                <a class="link-more" href="pet-taxi.html">Learn more
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Pet Photography -->
-          <article class="service-card">
-            <div class="service-card__media">
-              <img src="assets/images/hero-3.webp" alt="Beautifully photographed puppy with soulful eyes" loading="lazy">
-              <span class="service-card__icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
-              </span>
-            </div>
-            <div class="service-card__body">
-              <h3>Pet Photography</h3>
-              <p>A proper portrait session on the meadows or in our studio corner — because phone photos don't do them justice.</p>
-              <div class="service-card__tags"><span>Studio &amp; outdoor</span><span>Edited gallery</span><span>Prints available</span></div>
-              <div class="service-card__foot">
-                <span class="service-card__price">From<strong>₹2,500 / session</strong></span>
-                <a class="link-more" href="pet-photography.html">Learn more
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Veterinary Support -->
-          <article class="service-card">
-            <div class="service-card__media">
-              <img src="assets/images/puppy-school.webp" alt="Calm dog receiving a gentle wellness check" loading="lazy">
-              <span class="service-card__icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
-              </span>
-            </div>
-            <div class="service-card__body">
-              <h3>Veterinary Support</h3>
-              <p>On-call vet care, wellness checks and vaccination guidance — for ranch guests and neighbourhood dogs alike.</p>
-              <div class="service-card__tags"><span>On-call 365 days</span><span>Wellness checks</span><span>Vaccination camps</span></div>
-              <div class="service-card__foot">
-                <span class="service-card__price">From<strong>₹600 / check-up</strong></span>
-                <a class="link-more" href="veterinary-support.html">Learn more
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                </a>
-              </div>
-            </div>
-          </article>
         </div>
       </div>
     </section>
@@ -498,21 +318,20 @@
       </div>
     </section>
 
-    <!-- ================= STAYS / PRICING TEASER ================= -->
+    <!-- ================= STAY OPTIONS ================= -->
     <section class="section section--grand">
       <div class="container">
         <div class="section-head section-head--center" data-reveal>
-          <span class="eyebrow eyebrow--center">Simple, Honest Rates</span>
+          <span class="eyebrow eyebrow--center">Popular Ranch Plans</span>
           <h2 class="heading-1">Choose how they stay</h2>
-          <p class="lead" style="margin-inline:auto;">Every rate includes meals, play sessions, and daily photo updates. No surprise add-ons, ever.</p>
+          <p class="lead" style="margin-inline:auto;">Every stay is built around thoughtful care, active play and updates that keep you close.</p>
         </div>
 
         <div class="price-cards" data-reveal-stagger>
           <div class="price-card">
             <div class="price-card__kicker">Day Guest</div>
             <h3>Daycare</h3>
-            <div class="price-card__amount">₹750 <span class="per">/ full day</span></div>
-            <p class="price-card__note">Half-day (up to 5 hours) at ₹400</p>
+            <p class="price-card__note">Half-day and full-day visits available</p>
             <ul class="price-card__list">
               <li><span class="check">✓</span>Supervised pack play, all day</li>
               <li><span class="check">✓</span>Lunch &amp; nap under the fans</li>
@@ -526,8 +345,7 @@
             <span class="price-card__flag">Most Loved</span>
             <div class="price-card__kicker">Overnight Guest</div>
             <h3>Boarding</h3>
-            <div class="price-card__amount">₹900 <span class="per">/ night</span></div>
-            <p class="price-card__note">₹850 from 7 nights · ₹800 from 30 nights</p>
+            <p class="price-card__note">Short breaks and extended stays available</p>
             <ul class="price-card__list">
               <li><span class="check">✓</span>Private garden suite</li>
               <li><span class="check">✓</span>Three walks &amp; two play blocks daily</li>
@@ -540,12 +358,11 @@
           <div class="price-card">
             <div class="price-card__kicker">Ranch Club</div>
             <h3>Membership</h3>
-            <div class="price-card__amount">₹6,999 <span class="per">/ month</span></div>
-            <p class="price-card__note">Unlimited daycare plans from ₹11,999</p>
+            <p class="price-card__note">Flexible monthly plans for regular guests</p>
             <ul class="price-card__list">
               <li><span class="check">✓</span>12 daycare days a month</li>
               <li><span class="check">✓</span>Priority festival-season booking</li>
-              <li><span class="check">✓</span>10% off boarding &amp; grooming</li>
+              <li><span class="check">✓</span>Member benefits on boarding &amp; grooming</li>
               <li><span class="check">✓</span>One spa session included</li>
             </ul>
             <a class="btn btn--ghost btn--block" href="membership.html">Compare Plans</a>
@@ -734,9 +551,10 @@
 
   </main>
 
-  <div data-include="components/footer.html"></div>
+  <div data-include="footer"></div>
 
-  <script type="module" src="js/main.js"></script>
-  <script type="module" src="js/animations.js"></script>
+  <script defer src="js/components.js?v=20260923"></script>
+  <script defer src="js/main.js?v=20260923"></script>
+  <script defer src="js/animations.js?v=20260923"></script>
 </body>
 </html>

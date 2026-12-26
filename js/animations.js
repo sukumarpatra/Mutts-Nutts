@@ -4,6 +4,7 @@
    driven; everything degrades gracefully without JS.
    ========================================================================== */
 
+(() => {
 "use strict";
 
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -87,7 +88,7 @@ function initCounters() {
    Lazy image fade-in (native loading="lazy" + graceful class toggle)
    -------------------------------------------------------------------------- */
 function initLazyImages() {
-  document.querySelectorAll('img[loading="lazy"]').forEach((img) => {
+  document.querySelectorAll('img[loading="lazy"]:not(.is-loaded)').forEach((img) => {
     if (img.complete && img.naturalWidth > 0) {
       img.classList.add("is-loaded");
     } else {
@@ -142,6 +143,9 @@ document.addEventListener("DOMContentLoaded", () => {
   initReveals();
   initCounters();
   initLazyImages();
+  // Header/footer are injected after DOMContentLoaded; pick up their lazy images too
+  document.addEventListener("components:loaded", initLazyImages);
   initTiltCards();
   initReviewRail();
 });
+})();

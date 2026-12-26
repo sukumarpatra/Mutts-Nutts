@@ -6,7 +6,11 @@
   <title>Reserve a Stay — Mutts &amp; Nutts | Luxury Dog Resort, Bengaluru</title>
   <meta name="description" content="Reserve boarding, daycare, grooming, training or the pet taxi in a few minutes. Tell us about your dog once — we remember everything.">
   <link rel="canonical" href="https://www.muttsandnutts.com/booking.html">
-  <link rel="icon" type="image/webp" href="assets/images/logo.webp">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#22392b">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Reserve a Stay — Mutts &amp; Nutts">
   <meta property="og:description" content="Book boarding, daycare, grooming, training or the pet taxi in minutes.">
@@ -16,10 +20,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/variables.css">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/animations.css">
-  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/variables.css?v=20260923">
+  <link rel="stylesheet" href="css/style.css?v=20260923">
+  <link rel="stylesheet" href="css/animations.css?v=20260923">
+  <link rel="stylesheet" href="css/responsive.css?v=20260923">
 </head>
 
 <body data-page="booking">
@@ -30,7 +34,7 @@
     </div>
   </div>
 
-  <div data-include="components/header.html"></div>
+  <div data-include="header"></div>
 
   <main id="main">
     <section class="page-hero" style="padding-bottom: clamp(3.5rem, 6vw, 5rem);">
@@ -75,42 +79,42 @@
                     <input type="radio" name="service" value="Overnight Boarding" data-validate="required" checked>
                     <span class="svc">
                       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9v11h14V9"/></svg>
-                      <strong>Overnight Boarding</strong><span>from ₹900/night</span>
+                      <strong>Overnight Boarding</strong><span>Private garden suites</span>
                     </span>
                   </label>
                   <label>
                     <input type="radio" name="service" value="Daycare">
                     <span class="svc">
                       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
-                      <strong>Daycare &amp; Play</strong><span>from ₹400</span>
+                      <strong>Daycare &amp; Play</strong><span>Half &amp; full days</span>
                     </span>
                   </label>
                   <label>
                     <input type="radio" name="service" value="Grooming">
                     <span class="svc">
                       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 8.5 20 20M8.5 15.5 20 4"/></svg>
-                      <strong>Spa &amp; Grooming</strong><span>from ₹800</span>
+                      <strong>Spa &amp; Grooming</strong><span>Fear-free care</span>
                     </span>
                   </label>
                   <label>
                     <input type="radio" name="service" value="Dog Training">
                     <span class="svc">
                       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 15 8l6 .9-4.4 4.3 1 6.1L12 16.4 6.4 19.3l1-6.1L3 8.9 9 8z"/></svg>
-                      <strong>Dog Training</strong><span>from ₹1,200</span>
+                      <strong>Dog Training</strong><span>Private sessions</span>
                     </span>
                   </label>
                   <label>
                     <input type="radio" name="service" value="Board & Train">
                     <span class="svc">
                       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5z"/></svg>
-                      <strong>Board &amp; Train</strong><span>from ₹22,000</span>
+                      <strong>Board &amp; Train</strong><span>2–4 week programmes</span>
                     </span>
                   </label>
                   <label>
                     <input type="radio" name="service" value="Pet Taxi">
                     <span class="svc">
                       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14l-1.5-6h-11z"/><circle cx="7.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/><path d="M6.5 11 8 6h8l1.5 5"/></svg>
-                      <strong>Pet Taxi</strong><span>from ₹500</span>
+                      <strong>Pet Taxi</strong><span>Door-to-door travel</span>
                     </span>
                   </label>
                   <label>
@@ -124,7 +128,7 @@
                     <input type="radio" name="service" value="Membership">
                     <span class="svc">
                       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7z"/></svg>
-                      <strong>Membership</strong><span>from ₹3,999/mo</span>
+                      <strong>Membership</strong><span>Flexible monthly plans</span>
                     </span>
                   </label>
                   <label>
@@ -386,10 +390,11 @@
     </section>
   </main>
 
-  <div data-include="components/footer.html"></div>
-  <script type="module" src="js/main.js"></script>
-  <script type="module" src="js/animations.js"></script>
-  <script type="module" src="js/form.js"></script>
-  <script type="module" src="js/booking.js"></script>
+  <div data-include="footer"></div>
+  <script defer src="js/components.js?v=20260923"></script>
+  <script defer src="js/main.js?v=20260923"></script>
+  <script defer src="js/animations.js?v=20260923"></script>
+  <script defer src="js/form.js?v=20260923"></script>
+  <script defer src="js/booking.js?v=20260923"></script>
 </body>
 </html>

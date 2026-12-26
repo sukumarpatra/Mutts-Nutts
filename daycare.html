@@ -4,9 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Dog Daycare &amp; Swimming in Whitefield, Bengaluru — Mutts &amp; Nutts</title>
-  <meta name="description" content="Supervised pack play, swimming and nap-time on two lakeside acres. Half-day ₹400, full day ₹750 — home by dinner, gloriously tired.">
+  <meta name="description" content="Supervised pack play, swimming and nap-time on two lakeside acres — home by dinner, gloriously tired.">
   <link rel="canonical" href="https://www.muttsandnutts.com/daycare.html">
-  <link rel="icon" type="image/webp" href="assets/images/logo.webp">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#22392b">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Dog Daycare &amp; Swimming — Mutts &amp; Nutts">
   <meta property="og:description" content="Supervised pack play, swimming and naps on two lakeside acres.">
@@ -15,10 +19,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/variables.css">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/animations.css">
-  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/variables.css?v=20260923">
+  <link rel="stylesheet" href="css/style.css?v=20260923">
+  <link rel="stylesheet" href="css/animations.css?v=20260923">
+  <link rel="stylesheet" href="css/responsive.css?v=20260923">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -26,8 +30,7 @@
     "name": "Dog Daycare and Swimming",
     "provider": { "@type": "LocalBusiness", "name": "Mutts & Nutts Dog Ranch", "telephone": "+91-63661-27771" },
     "areaServed": "Bengaluru",
-    "description": "Supervised dog daycare with pack play, swimming and rest time on a two-acre lakeside ranch.",
-    "offers": { "@type": "Offer", "price": "400", "priceCurrency": "INR" }
+    "description": "Supervised dog daycare with pack play, swimming and rest time on a two-acre lakeside ranch."
   }
   </script>
 </head>
@@ -40,7 +43,7 @@
     </div>
   </div>
 
-  <div data-include="components/header.html"></div>
+  <div data-include="header"></div>
 
   <main id="main">
     <section class="page-hero">
@@ -54,7 +57,6 @@
         <h1>The best tired your dog will ever be</h1>
         <p class="lead">Full days of matched pack play, splash sessions in the cove, and proper naps under the fans — home by dinner, fast asleep by eight.</p>
         <div class="page-hero__meta">
-          <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>₹400 half-day · ₹750 full day</span>
           <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>7 AM – 9 PM, every day</span>
           <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>1 handler per 6 dogs</span>
         </div>
@@ -113,8 +115,7 @@
           <div class="price-card">
             <div class="price-card__kicker">Quick Recharge</div>
             <h3>Half Day</h3>
-            <div class="price-card__amount">₹400 <span class="per">/ up to 5 hrs</span></div>
-            <p class="price-card__note">Perfect for WFH afternoons</p>
+            <p class="price-card__note">Up to 5 hours · perfect for WFH afternoons</p>
             <ul class="price-card__list">
               <li><span class="check">✓</span>One full play block with the pack</li>
               <li><span class="check">✓</span>Meadow walk &amp; sniff time</li>
@@ -123,11 +124,10 @@
             <a class="btn btn--ghost btn--block" href="booking.html?service=Daycare">Book Half Day</a>
           </div>
           <div class="price-card price-card--featured tilt-card">
-            <span class="price-card__flag">Best Value</span>
+            <span class="price-card__flag">Most Popular</span>
             <div class="price-card__kicker">The Full Ranch Day</div>
             <h3>Full Day</h3>
-            <div class="price-card__amount">₹750 <span class="per">/ 5–12 hrs</span></div>
-            <p class="price-card__note">Drop off at 7, collect by 9</p>
+            <p class="price-card__note">5–12 hours · drop off at 7, collect by 9</p>
             <ul class="price-card__list">
               <li><span class="check">✓</span>Morning &amp; afternoon play blocks</li>
               <li><span class="check">✓</span>Pool session (warm days)</li>
@@ -139,12 +139,11 @@
           <div class="price-card">
             <div class="price-card__kicker">The Regular</div>
             <h3>Ranch Club</h3>
-            <div class="price-card__amount">₹6,999 <span class="per">/ month</span></div>
-            <p class="price-card__note">12 full days — ₹583 per visit</p>
+            <p class="price-card__note">For dogs who thrive on a steady routine</p>
             <ul class="price-card__list">
               <li><span class="check">✓</span>Everything in Full Day</li>
               <li><span class="check">✓</span>Priority booking, all year</li>
-              <li><span class="check">✓</span>10% off boarding &amp; grooming</li>
+              <li><span class="check">✓</span>Member benefits on boarding &amp; grooming</li>
             </ul>
             <a class="btn btn--ghost btn--block" href="membership.html">See Membership</a>
           </div>
@@ -211,9 +210,9 @@
             <img src="assets/images/puppy-school.webp" alt="" loading="lazy" aria-hidden="true">
           </div>
           <h2>First day of play is on the house</h2>
-          <p>Every new ranch guest gets a complimentary half-day trial — including the temperament assessment and a full report card.</p>
+          <p>Every new ranch guest starts with a half-day trial, including the temperament assessment and a full report card.</p>
           <div class="cta-band__actions">
-            <a class="btn btn--gold btn--lg" href="booking.html?service=Daycare">Claim the Free Trial</a>
+            <a class="btn btn--gold btn--lg" href="booking.html?service=Daycare">Book a Trial Day</a>
             <a class="btn btn--ghost-light btn--lg" href="contact.html">Talk to Us First</a>
           </div>
         </div>
@@ -221,8 +220,9 @@
     </section>
   </main>
 
-  <div data-include="components/footer.html"></div>
-  <script type="module" src="js/main.js"></script>
-  <script type="module" src="js/animations.js"></script>
+  <div data-include="footer"></div>
+  <script defer src="js/components.js?v=20260923"></script>
+  <script defer src="js/main.js?v=20260923"></script>
+  <script defer src="js/animations.js?v=20260923"></script>
 </body>
 </html>

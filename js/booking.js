@@ -3,10 +3,10 @@
    Multi-step reservation wizard + Google Sheets (Apps Script) submission.
    ========================================================================== */
 
+(() => {
 "use strict";
+const { showToast, validateGroup, attachLiveValidation, initDropzones, fileToBase64 } = window.MN;
 
-import { showToast } from "./main.js";
-import { validateGroup, attachLiveValidation, initDropzones, fileToBase64 } from "./form.js";
 
 /* --------------------------------------------------------------------------
    CONFIG — paste your deployed Google Apps Script Web App URL here.
@@ -31,7 +31,7 @@ function generateBookingId() {
 /* --------------------------------------------------------------------------
    Google Sheets submission (shared with the contact form)
    -------------------------------------------------------------------------- */
-export async function submitToSheet(payload) {
+async function submitToSheet(payload) {
   if (!payload.bookingId) payload.bookingId = generateBookingId();
   payload.submittedAt = new Date().toISOString();
   payload.pageUrl = window.location.href;
@@ -83,7 +83,7 @@ function initBookingWizard() {
     dateInput.max = max.toISOString().split("T")[0];
   }
 
-  function goTo(i) {
+  function goTo(i, { scroll = true } = {}) {
     index = i;
     steps.forEach((step, n) => step.classList.toggle("is-active", n === i));
     progress.forEach((p, n) => {
@@ -94,7 +94,8 @@ function initBookingWizard() {
     nextBtn.style.display = i === steps.length - 1 ? "none" : "";
     submitBtn.style.display = i === steps.length - 1 ? "" : "none";
     if (i === steps.length - 1) renderReview();
-    document.querySelector(".booking-panel")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    // Bring the panel into view when changing steps, but not on first load
+    if (scroll) document.querySelector(".booking-panel")?.scrollIntoView({ behavior: "smooth", block: "start" });
     updateSummary();
   }
 
@@ -213,7 +214,7 @@ function initBookingWizard() {
 
   attachLiveValidation(form);
   initDropzones(form);
-  goTo(0);
+  goTo(0, { scroll: false });
 
   /* Pre-select service from ?service= query param (used by service pages) */
   const requested = new URLSearchParams(window.location.search).get("service");
@@ -229,3 +230,7 @@ function initBookingWizard() {
 }
 
 document.addEventListener("DOMContentLoaded", initBookingWizard);
+
+// Shared with the other page scripts (no ES modules, so the site also works from file://)
+window.MN = Object.assign(window.MN || {}, { submitToSheet });
+})();
